@@ -40,5 +40,5 @@
 ## 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeHack0&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+  <img height="165" src="https://zehack0-readme-stats.vercel.app/api/top-langs/?username=ZeHack0&layout=compact&hide=html,tex&hide_border=true&theme=transparent" alt="Most used languages" />
 </p>
