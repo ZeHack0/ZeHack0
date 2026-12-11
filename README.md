@@ -19,10 +19,10 @@
 
 ## 🛠️ Stack
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,lua&perline=7" alt="Langages" />
 </p>
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,postgres,docker,linux,git&perline=7" alt="Web et outils" />
 </p>
 
@@ -30,11 +30,11 @@
 
 | Projet | Description | Stack |
 |:--|:--|:--|
-| 🕹️ **[Arcade](https://github.com/ZeHack0/my_arcade)** | Plateforme de jeux rétro : un core charge les jeux et les librairies graphiques en `.so` au runtime, avec changement de rendu en pleine partie. | C++ · dlopen · Plugins |
-| 🌍 **[Zappy](https://github.com/ZeHack0/my_zappy)** | Jeu multijoueur en réseau : un serveur fait tourner le monde, des IA s'y affrontent et un client graphique affiche la partie. | C++ · Réseau · IA |
-| 🔫 **[Wolfenstein](https://github.com/ZeHack0/my_wolfenstein)** | Remake de Wolfenstein 3D en C avec CSFML, avec un moteur en raycasting et une direction artistique cyberpunk. | C · CSFML · Raycasting |
-| 👾 **[Space Hunter](https://github.com/ZeHack0/my_hunter-space_hunter)** | Un Duck Hunt version spatiale : défends ta base en abattant les vaisseaux ennemis, qui accélèrent avec le temps. | C · CSFML |
-| 🧩 **[Setting Up](https://github.com/ZeHack0/Setting-Up)** | Trouve le plus grand carré possible sur une carte en évitant les obstacles, à partir d'un fichier ou d'une carte générée. | C · Algorithmique |
+| **[Arcade](https://github.com/ZeHack0/my_arcade)** | Plateforme de jeux rétro : un core charge les jeux et les librairies graphiques en `.so` au runtime, avec changement de rendu en pleine partie. | C++ · dlopen · Plugins |
+| **[Zappy](https://github.com/ZeHack0/my_zappy)** | Jeu multijoueur en réseau : un serveur fait tourner le monde, des IA s'y affrontent et un client graphique affiche la partie. | C++ · Réseau · IA |
+| **[Wolfenstein](https://github.com/ZeHack0/my_wolfenstein)** | Remake de Wolfenstein 3D en C avec CSFML, avec un moteur en raycasting et une direction artistique cyberpunk. | C · CSFML · Raycasting |
+| **[Space Hunter](https://github.com/ZeHack0/my_hunter-space_hunter)** | Un Duck Hunt version spatiale : défends ta base en abattant les vaisseaux ennemis, qui accélèrent avec le temps. | C · CSFML |
+| **[Setting Up](https://github.com/ZeHack0/Setting-Up)** | Trouve le plus grand carré possible sur une carte en évitant les obstacles, à partir d'un fichier ou d'une carte générée. | C · Algorithmique |
 
 ## 📊 Stats
 
