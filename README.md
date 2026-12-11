@@ -1,6 +1,6 @@
 <h1 align="center">Salut, moi c'est Ronan 👋</h1>
 <p align="center">
-  Étudiant à <b>Epitech Rennes</b> · Développeur <b>C++</b>, <b>Web</b> & <b>DevOps</b>
+  Étudiant en 3e année à <b>Epitech</b> · Systèmes en <b>C/C++</b>, jeux en réseau & <b>Web</b>
 </p>
 
 <p align="center">
@@ -12,29 +12,29 @@
 
 ## 🧑‍💻 À propos
 
-- 🎓 Étudiant à Epitech (Rennes)
-- 🔭 En ce moment : **[AREA](https://github.com/marionmousset/AREA)**, une plateforme d'automatisation (FastAPI, PostgreSQL, Docker)
-- 🌱 J'apprends : la robotique et l'IoT
-- ⚡ J'aime : les jeux vidéo, le réseau et tout ce qui touche au bas niveau
+- 🎓 Tek3 à Epitech, en Bretagne
+- 🔭 En ce moment : **[AREA](https://github.com/marionmousset/AREA)** et le lancement de notre Epitech Innovative Project
+- ⚙️ J'aime le code proche de la machine qui doit quand même parler au monde extérieur : serveurs, boucles de jeu, protocoles
+- 💼 Je cherche un stage en 2027, en fullstack ou en développement de jeux
 
 ## 🛠️ Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,nextjs,react,fastapi&perline=7" alt="Langages et frameworks" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,lua&perline=7" alt="Langages" />
 </p>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,ansible,postgres,redis,linux,git,github&perline=7" alt="Outils DevOps" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,postgres,docker,linux,git&perline=7" alt="Web et outils" />
 </p>
 
-## 🚀 Projets phares
+## 🚀 Projets
 
 | Projet | Description | Stack |
 |:--|:--|:--|
-| 🚀 **R-Type** | Shoot'em up multijoueur en réseau. Je me suis occupé du client. | C++ · SDL3 · Réseau |
-| 🌍 **[Zappy](https://github.com/ZeHack0/my_zappy)** | Jeu en réseau avec un serveur, des IA et un client graphique 3D (raycasting, parsing du protocole). | C++ · raylib |
-| 🐙 **Octopus** | Déploiement distribué d'une stack multi-services avec six rôles Ansible, Vault et systemd. | Ansible · Flask · Redis · PostgreSQL |
-| 💳 **CartePro** | Web app qui simule une carte d'avantages salariés, avec des espaces salarié, partenaire et admin. | Next.js · TypeScript |
-| 🎮 **Caisse++** | Projet perso : une app pour apprendre le C++ avec des exercices façon piscine Epitech. | En cours |
+| 🕹️ **[Arcade](https://github.com/ZeHack0/my_arcade)** | Plateforme de jeux rétro : un core charge les jeux et les librairies graphiques en `.so` au runtime, avec changement de rendu en pleine partie. | C++ · dlopen · Plugins |
+| 🌍 **[Zappy](https://github.com/ZeHack0/my_zappy)** | Jeu multijoueur en réseau : un serveur fait tourner le monde, des IA s'y affrontent et un client graphique affiche la partie. | C++ · Réseau · IA |
+| 🔫 **[Wolfenstein](https://github.com/ZeHack0/my_wolfenstein)** | Remake de Wolfenstein 3D en C avec CSFML, avec un moteur en raycasting et une direction artistique cyberpunk. | C · CSFML · Raycasting |
+| 👾 **[Space Hunter](https://github.com/ZeHack0/my_hunter-space_hunter)** | Un Duck Hunt version spatiale : défends ta base en abattant les vaisseaux ennemis, qui accélèrent avec le temps. | C · CSFML |
+| 🧩 **[Setting Up](https://github.com/ZeHack0/Setting-Up)** | Trouve le plus grand carré possible sur une carte en évitant les obstacles, à partir d'un fichier ou d'une carte générée. | C · Algorithmique |
 
 ## 📊 Stats
 
